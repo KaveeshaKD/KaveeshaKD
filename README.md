@@ -1,10 +1,10 @@
 <h1 align="left">Hi 👋, I'm Kaveesha</h1>
-<h3 align="left">A passionate Software Engineering undergraduate from Sri Lanka 🇱🇰</h3>
+<h3 align="left">A passionate Project Management undergraduate from Sri Lanka 🇱🇰</h3>
 
 ## 🙋‍♂️ About Me
 
 I'm a **Software Engineering undergraduate** who enjoys building **full-stack web applications** and solving real-world problems with code.
-Currently working on my **final-year research project** on **rubber cultivation and production management**.
+Currently working on my **final-year research project** on **Travel budget planning**.
 
 - 🔭 I'm currently working on **[Final_Year_Research_Project](https://github.com/KaveeshaKD/Final_Year_Research_Project)**
 - 🌱 I'm currently learning **React, Node.js and Cloud**
