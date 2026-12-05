@@ -9,7 +9,7 @@ Currently working on my **final-year research project** on **rubber cultivation 
 - 🔭 I'm currently working on **[Final_Year_Research_Project](https://github.com/KaveeshaKD/Final_Year_Research_Project)**
 - 🌱 I'm currently learning **React, Node.js and Cloud**
 - 👯 I'm looking to collaborate on **open-source projects**
-- 📫 How to reach me: **your.email@example.com**
+- 📫 How to reach me: **kavishdilshan47@gmail.com**
 
 ## 🛠️ My Skills
 
