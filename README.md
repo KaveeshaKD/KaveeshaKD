@@ -43,9 +43,10 @@ Currently working on my **final-year research project** on **rubber cultivation 
   <img height="170" src="https://streak-stats.demolab.com/?user=KaveeshaKD&theme=dark&hide_border=true" alt="GitHub streak" />
 </p>
 
-<p align="center">
+
+<!--<p align="center">
   <img height="170" src="https://github-readme-stats-fork-mauve.vercel.app/api/top-langs/?username=KaveeshaKD&layout=compact&langs_count=6&theme=dark&hide_border=true" alt="Top languages" />
-</p>
+</p>-->
 
 ## 🟡 Contribution Graph
 
