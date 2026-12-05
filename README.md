@@ -3,7 +3,7 @@
 
 ## 🙋‍♂️ About Me
 
-I'm a **Software Engineering undergraduate** who enjoys building **full-stack web applications** and solving real-world problems with code.
+I'm a **Project Management undergraduate** who enjoys building **full-stack web applications** and solving real-world problems with code.
 Currently working on my **final-year research project** on **Travel budget planning**.
 
 - 🔭 I'm currently working on **[Final_Year_Research_Project](https://github.com/KaveeshaKD/Final_Year_Research_Project)**
